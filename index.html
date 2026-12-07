@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SideInvoice by ShipFlow — Side-Panel Invoice Studio for Chrome</title>
+  <meta name="description" content="Zero-server Chrome Side-Panel Invoice Studio for freelancers. Magic-Paste client quotes, 3 designer PDF themes, 5 languages (incl. Arabic RTL), and 1-click Gmail/WhatsApp/Telegram send." />
+  <link rel="canonical" href="https://sideinvoice.shipflowlab.com/" />
+  <link rel="icon" type="image/svg+xml" href="./icons/logo.svg" />
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --border: rgba(148,163,184,0.2); --text: #f8fafc; --muted: #94a3b8; --accent: #6366f1; --green: #10b981; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--border); padding: 14px 0; }
+    .head-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 16px; }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .by { font-size: 12px; color: #a5b4fc; text-decoration: none; font-weight: 600; margin-left: 6px; }
+    .by:hover { text-decoration: underline; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid transparent; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: rgba(255,255,255,0.08); color: #fff; border-color: var(--border); }
+    .hero { padding: 64px 0 44px; text-align: center; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; color: #a5b4fc; background: rgba(99,102,241,0.16); border: 1px solid rgba(99,102,241,0.4); padding: 4px 12px; border-radius: 999px; margin-bottom: 16px; }
+    h1 { margin: 0 0 14px; font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.1; letter-spacing: -0.02em; }
+    .sub { margin: 0 auto 26px; max-width: 660px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 36px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .privacy-box { background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.3); border-radius: 14px; padding: 22px; margin: 28px 0 48px; }
+    .privacy-box h2 { margin: 0 0 8px; font-size: 18px; color: #6ee7b7; }
+    .privacy-box p { margin: 0; font-size: 14px; color: #cbd5e1; }
+    footer { border-top: 1px solid var(--border); padding: 22px 0 32px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
+    footer a { color: #a5b4fc; text-decoration: none; margin-left: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap head-in">
+      <div style="display:flex;align-items:baseline;">
+        <a href="./" class="brand"><img src="./icons/logo.svg" alt="SideInvoice Logo" /> SideInvoice</a>
+        <a href="https://shipflowlab.com/" target="_blank" rel="noopener noreferrer" class="by">by ShipFlow</a>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="./sidepanel.html" class="btn btn-secondary">Try Live Studio</a>
+        <a href="https://shipflow.gumroad.com/l/sideinvoice-pro" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Pro ($9.99 Once)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="pill">CHROME SIDE PANEL EXTENSION &bull; 100% LOCAL</span>
+      <h1>Generate designer PDF invoices right next to Gmail &amp; WhatsApp.</h1>
+      <p class="sub">
+        No monthly SaaS. Open SideInvoice in Chrome's native Side Panel, Magic-Paste any client quote, pick a designer theme, and export crisp vector PDFs in 5 languages.
+      </p>
+      <div class="actions">
+        <a href="./sidepanel.html" class="btn btn-primary">Open Interactive Web Preview</a>
+        <a href="https://shipflow.gumroad.com/l/sideinvoice-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Unlock Pro ($9.99 Once)</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>✨ Smart Paste v2</h3>
+        <p>Paste messy quotes like "Acme Corp - 38 hours @ 15 CAD/hr (May 1 - 31)" and auto-fill Client, Address, Period, Hours &amp; Rate.</p>
+      </div>
+      <div class="card">
+        <h3>3 Vector PDF Themes</h3>
+        <p>Minimalist Swiss (Free), Creative Studio (Pro), and Classic Executive (Pro) with custom accent color swatches.</p>
+      </div>
+      <div class="card">
+        <h3>5 PDF Languages + RTL</h3>
+        <p>Keep the editor in English while exporting invoices in English, French, German, Spanish, or Arabic (full RTL).</p>
+      </div>
+      <div class="card">
+        <h3>Quick Send (Zero Friction)</h3>
+        <p>1-click pre-filled messages for Gmail, WhatsApp, Telegram, and your Email App — plus local PAID/UNPAID history.</p>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy-box">
+      <h2>Privacy Policy (Zero-Server Guarantee)</h2>
+      <p>
+        SideInvoice stores your Business Profile, Logo, and Invoice History strictly inside your own browser (<code>chrome.storage.local</code>). Zero client names, emails, or invoice amounts are ever sent to ShipFlow servers. Network access is used solely when you voluntarily activate a Pro license key via Gumroad's License API.
+      </p>
+    </section>
+
+    <footer>
+      <span>Built by <a href="https://shipflowlab.com/" target="_blank" rel="noopener noreferrer" style="margin:0;">ShipFlow Lab</a> &mdash; Private Financial &amp; Freelance Tools</span>
+      <div>
+        <a href="https://shipflowlab.com/" target="_blank" rel="noopener noreferrer">ShipFlow Lab</a>
+        <a href="https://shipflow.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad Store</a>
+        <a href="https://x.com/shipflowlab" target="_blank" rel="noopener noreferrer">X (@shipflowlab)</a>
+        <a href="https://github.com/shipflowlab/sideinvoice" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

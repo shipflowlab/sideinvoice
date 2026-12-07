@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SideInvoice — Print &amp; Save Vector PDF</title>
+  <link rel="stylesheet" href="./print.css" />
+</head>
+<body>
+  <div class="print-toolbar no-print">
+    <div class="pt-left">
+      <strong>SideInvoice Print Studio</strong>
+      <span id="ptMeta">Choose "Save as PDF" in Destination &amp; uncheck Headers/Footers</span>
+    </div>
+    <div class="pt-actions">
+      <button id="ptGmailBtn" class="pt-btn" type="button">Gmail</button>
+      <button id="ptWaBtn" class="pt-btn" type="button">WhatsApp</button>
+      <button id="ptTgBtn" class="pt-btn" type="button">Telegram</button>
+      <button id="ptMailBtn" class="pt-btn" type="button">Email</button>
+      <button id="printNowBtn" class="pt-btn pt-btn-primary" type="button">Save as PDF / Print</button>
+      <button id="closePrintBtn" class="pt-btn" type="button">Close</button>
+    </div>
+  </div>
+
+  <main class="page-wrap">
+    <article id="invoiceSheet" class="sheet theme-swiss"></article>
+  </main>
+
+  <script src="./parser.js"></script>
+  <script src="./print.js"></script>
+</body>
+</html>
