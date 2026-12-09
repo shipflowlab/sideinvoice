@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SideInvoice by ShipFlow</title>
+  <meta name="description" content="Privacy Policy for SideInvoice Chrome Extension by ShipFlow Lab. 100% local storage, zero external telemetry." />
+  <link rel="canonical" href="https://sideinvoice.shipflowlab.com/privacy.html" />
+  <link rel="icon" type="image/svg+xml" href="./icons/logo.svg" />
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --border: rgba(148,163,184,0.2); --text: #f8fafc; --muted: #94a3b8; --accent: #6366f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
+    a { color: #a5b4fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; color: #e2e8f0; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="./">&larr; Back to SideInvoice</a>
+      <a href="./terms.html">Terms of Use</a>
+    </div>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 2026 &bull; Product: SideInvoice Chrome Extension &bull; Publisher: ShipFlow Lab</p>
+
+      <h2>1. Zero-Server Architecture (Local Storage Only)</h2>
+      <p>SideInvoice processes and stores all invoice data, business profile details, uploaded company logos, client addresses, and invoice history strictly on your local device using Chrome's built-in <code>chrome.storage.local</code> API. ShipFlow Lab does not operate a backend database for SideInvoice and never receives, views, or stores your invoices.</p>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><strong><code>sidePanel</code>:</strong> Used solely to display the SideInvoice studio inside Chrome's native Side Panel alongside your active browser tab.</li>
+        <li><strong><code>storage</code>:</strong> Used solely to persist your business profile, logo, language preference, invoice history, and optional Pro license key locally on your device.</li>
+        <li><strong>Host access (<code>https://api.gumroad.com/*</code>):</strong> Used solely when you voluntarily enter a SideInvoice Pro license key to verify your purchase against Gumroad's public license verification endpoint.</li>
+      </ul>
+
+      <h2>3. Quick Send Integrations</h2>
+      <p>When you click Quick Send (Gmail, WhatsApp, Telegram, or Email), SideInvoice opens the corresponding service in a browser tab with your pre-filled invoice summary text. No messages are sent automatically without your explicit action.</p>
+
+      <h2>4. Analytics, Tracking &amp; Third-Party Sharing</h2>
+      <p>SideInvoice contains no third-party advertising SDKs, behavioral tracking, or analytics telemetry. We do not sell, rent, or transfer user data to third parties.</p>
+
+      <h2>5. Contact &amp; Support</h2>
+      <p>For privacy questions or support requests, reach us via <a href="https://github.com/shipflowlab/sideinvoice/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>, <a href="https://x.com/shipflowlab" target="_blank" rel="noopener noreferrer">X (@shipflowlab)</a>, or <a href="https://shipflowlab.com/privacy.html" target="_blank" rel="noopener noreferrer">ShipFlow Lab Privacy Policy</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
