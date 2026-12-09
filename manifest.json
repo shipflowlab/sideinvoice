@@ -3,7 +3,7 @@
   "name": "SideInvoice — Side-Panel Invoice Studio",
   "short_name": "SideInvoice",
   "version": "1.0.0",
-  "description": "Zero-server side-panel invoice studio for freelancers. Magic-paste client quotes, pick designer PDF themes, and export crisp vector PDFs right next to Gmail, Upwork, or Fiverr.",
+  "description": "Create, translate (5 languages), and send PDF invoices from Chrome's Side Panel with Smart Paste. Built by ShipFlow.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
