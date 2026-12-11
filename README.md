@@ -2,6 +2,7 @@
 
 **Side-Panel Invoice Studio for Chrome — Build & export crisp vector PDF invoices right next to Gmail, WhatsApp, or Telegram.**
 
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/sideinvoice-%E2%80%94-side-panel/algjjbdelhfbgjilnekodpeeglfbohfj
 - **Product Page & Live Web Demo:** https://sideinvoice.shipflowlab.com
 - **SideInvoice Pro ($9.99 Lifetime License):** https://shipflow.gumroad.com/l/sideinvoice-pro
 - **Studio Home:** https://shipflowlab.com
